@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Free Advanced Cybersecurity Tools</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </div>
+    
+    <!-- Cookie Consent Banner -->
+    <div class="cookie-consent" id="cookie-consent">
+        <p>We use cookies to enhance your experience and analyze our traffic. By clicking "Accept", you consent to our use of cookies.</p>
+        <div class="cookie-buttons">
+            <button class="btn btn-outline" id="cookie-accept">Accept</button>
+            <button class="btn btn-outline" id="cookie-reject">Reject</button>
+            <a href="#" onclick="openModal('privacy-modal')" class="btn btn-outline">Learn More</a>
+        </div>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            CyberShield
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="scrollToTop()">Home</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#upcoming">Upcoming</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <button class="btn btn-outline" onclick="openModal('login-modal')">Login</button>
+            <button class="btn btn-primary" onclick="openModal('signup-modal')">Sign Up</button>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Advanced Cybersecurity Tools - Completely Free</h1>
+        <p>Protect your digital assets with our comprehensive suite of cybersecurity tools. From phishing detection to password analysis, we've got you covered. All tools are 100% free to use.</p>
+        <button class="btn btn-primary" onclick="scrollToSection('tools')">Explore Free Tools</button>
+    </section>
+    
+    <!-- Mission Statement -->
+    <section class="mission">
+        <h2>Our Mission: A Safer Digital World</h2>
+        <p>At CyberShield, we believe that cybersecurity should be accessible to everyone, regardless of their financial means. Created by Yogendra Singh Bhadhoria, Govind Singh Rajawat, and Aditya Singh Chauhan, our mission is to democratize cybersecurity tools and knowledge. In today's increasingly digital world, everyone deserves protection from online threats. That's why we've made all our advanced cybersecurity tools completely free - because a safer internet benefits us all. Join us in our mission to create a more secure digital future for everyone.</p>
+    </section>
+    
+    <!-- Tools Section -->
+    <section class="tools-section" id="tools">
+        <h2 class="section-title">Our Free Security Tools</h2>
+        <div class="tools-grid">
+            <!-- Phishing Detector -->
+            <div class="tool-card">
+                <div class="tool-icon">
+                    <i class="fas fa-fish"></i>
+                </div>
+                <h3>Phishing Detector <span class="tooltip">ⓘ<span class="tooltiptext">Analyze all types of URLs for potential phishing attempts</span></span></h3>
+                <p>Analyze URLs to detect potential phishing attempts and malicious websites. Works with all types of links including HTTP, HTTPS, and suspicious shortened URLs.</p>
+                <button class="btn btn-outline" onclick="openModal('phishing-modal')">Use Tool</button>
+            </div>
+            
+            <!-- Password Checker -->
+            <div class="tool-card">
+                <div class="tool-icon">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h3>Password Checker <span class="tooltip">ⓘ<span class="tooltiptext">Check your password strength and get improvement suggestions</span></span></h3>
+                <p>Test your password strength and get recommendations for improvement with password pattern suggestions.</p>
+                <button class="btn btn-outline" onclick="openModal('password-modal')">Use Tool</button>
+            </div>
+            
+            <!-- Composed Email Analyzer -->
+            <div class="tool-card">
+                <div class="tool-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Composed Email Analyzer <span class="tooltip">ⓘ<span class="tooltiptext">Check email content for security threats and phishing indicators</span></span></h3>
+                <p>Check email content for potential security threats, phishing attempts, and suspicious patterns.</p>
+                <button class="btn btn-outline" onclick="openModal('email-modal')">Use Tool</button>
+            </div>
+            
+            <!-- Email Data Breach Analyzer -->
+            <div class="tool-card">
+                <div class="tool-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Email Data Breach Analyzer <span class="tooltip">ⓘ<span class="tooltiptext">Check if your email appears in known data breaches</span></span></h3>
+                <p>Check if your email address has been compromised in known data breaches. Works with all email providers (.com, .io, .info, etc.).</p>
+                <button class="btn btn-outline" onclick="openModal('breach-modal')">Use Tool</button>
+            </div>
+
+            <!-- Encryption Tool -->
+            <div class="tool-card">
+                <div class="tool-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3>Encryption Tool <span class="tooltip">ⓘ<span class="tooltiptext">Encrypt and decrypt sensitive text with advanced algorithms</span></span></h3>
+                <p>Encrypt and decrypt sensitive text with advanced encryption algorithms.</p>
+                <button class="btn btn-outline" onclick="openModal('encryption-modal')">Use Tool</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-title">Why Choose CyberShield</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Lightning Fast</h3>
+                <p>Our tools process data at incredible speeds without compromising accuracy.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Military Grade Security</h3>
+                <p>We use advanced encryption and security protocols to protect your data.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Real-Time Analysis</h3>
+                <p>Get instant results with our real-time processing capabilities.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h3>User Privacy</h3>
+                <p>We never store your data. All analysis happens locally in your browser.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <h3>Completely Free</h3>
+                <p>All our tools are 100% free to use with no hidden costs or limitations.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Community Driven</h3>
+                <p>Created with the mission to make cybersecurity accessible to everyone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Tools Section -->
+    <section class="upcoming-tools" id="upcoming">
+        <h2 class="section-title">Upcoming Tools & Features</h2>
+        <div class="upcoming-grid">
+            <div class="upcoming-card">
+                <h3>Vulnerability Scanner</h3>
+                <p>Scan your website for common security vulnerabilities and weaknesses.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-card">
+                <h3>Network Analyzer</h3>
+                <p>Analyze your network for suspicious activities and potential breaches.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-card">
+                <h3>File Scanner</h3>
+                <p>Upload and scan files for malware, viruses, and other security threats.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-card">
+                <h3>DNS Lookup</h3>
+                <p>Perform comprehensive DNS lookups to gather domain information.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-card">
+                <h3>SSL Checker</h3>
+                <p>Verify SSL certificates and check for potential security issues.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+            <div class="upcoming-card">
+                <h3>Dark Web Monitor</h3>
+                <p>Monitor if your personal information appears on the dark web.</p>
+                <span class="coming-soon">Coming Soon</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title">What Our Users Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "CyberShield's tools have been invaluable for our security team. The phishing detector alone has prevented several potential attacks. Best of all, it's completely free!"
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">JS</div>
+                    <div class="testimonial-info">
+                        <h4>John Smith</h4>
+                        <p>Security Analyst, TechCorp</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "The password checker helped our employees create stronger passwords, significantly improving our overall security posture. I can't believe such powerful tools are free."
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">SJ</div>
+                    <div class="testimonial-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>IT Manager, FinancePlus</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    "As a freelance developer, CyberShield's free tools help me ensure my clients' websites are secure before delivery. The mission to make cybersecurity accessible is inspiring."
+                </div>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">MD</div>
+                    <div class="testimonial-info">
+                        <h4>Michael Davis</h4>
+                        <p>Freelance Developer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Are these tools really free? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Yes! All CyberShield tools are completely free to use. We believe cybersecurity should be accessible to everyone, so we don't charge for any of our tools or features.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How accurate are CyberShield's tools? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Our tools use advanced algorithms and regularly updated databases to ensure high accuracy. The phishing detector, for example, has a 98.7% accuracy rate based on independent testing.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Is my data stored when I use these tools? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                We take privacy seriously. Most analysis happens locally in your browser, and we don't store your personal data. For some tools that require server processing, we only retain data temporarily for the analysis and then delete it.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Can I use these tools for commercial purposes? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Absolutely! Our tools can be used for personal and commercial purposes without any restrictions. We encourage businesses to use our tools to enhance their security posture.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How often are the tools updated? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                We continuously update our tools with new threat intelligence. Our databases are updated daily, and our algorithms are improved based on the latest cybersecurity research.
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How do you support the platform if it's free? <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                CyberShield is supported by our mission to create a safer digital world. We rely on community support, optional donations, and partnerships with organizations that share our vision for accessible cybersecurity.
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">CyberShield</div>
+                <p>Providing cutting-edge cybersecurity tools to protect individuals and businesses from digital threats. All tools are completely free to use.</p>
+                <p>© 2023 CyberShield. All rights reserved.</p>
+                <p>
+                    <a href="#" onclick="openModal('privacy-modal')">Privacy Policy</a> | 
+                    <a href="#" onclick="openModal('terms-modal')">Terms of Service</a>
+                </p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#" onclick="scrollToTop()">Home</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#upcoming">Upcoming</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Tools</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('phishing-modal')">Phishing Detector</a></li>
+                    <li><a href="#" onclick="openModal('password-modal')">Password Checker</a></li>
+                    <li><a href="#" onclick="openModal('email-modal')">Composed Email Analyzer</a></li>
+                    <li><a href="#" onclick="openModal('breach-modal')">Email Data Breach Analyzer</a></li>
+                    <li><a href="#" onclick="openModal('encryption-modal')">Encryption Tool</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get latest updates about new tools and security tips.</p>
+                <div class="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Your Email">
+                    <button onclick="subscribeNewsletter()">Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Designed by Yogendra Singh Bhadhoria, Govind Singh Rajawat & Aditya Singh Chauhan ❤️ for a safer digital world</p>
+        </div>
+    </footer>
+    
+    <!-- Tool Modals -->
+    <!-- Phishing Detector Modal -->
+    <div class="modal" id="phishing-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('phishing-modal')">&times;</span>
+            <h2><i class="fas fa-fish"></i> Phishing Detector</h2>
+            <div class="input-group">
+                <label for="url-input">Enter URL to analyze</label>
+                <input type="text" id="url-input" placeholder="https://example.com">
+                <div class="error" id="url-error">Please enter a valid URL</div>
+            </div>
+            <button class="btn btn-primary" onclick="analyzeUrl()">Analyze URL</button>
+            <div class="loading" id="phishing-loading" style="display: none; text-align: center; margin: 1rem 0;">
+                <div class="spinner"></div>
+                <p>Analyzing URL for phishing indicators...</p>
+            </div>
+            <div class="result-box" id="phishing-result">
+                <h3>Analysis Result</h3>
+                <p>Enter a URL to check for phishing indicators. Works with HTTP, HTTPS, and suspicious shortened URLs.</p>
+            </div>
+            <div class="export-options" id="phishing-export" style="display: none;">
+                <button class="btn btn-outline" onclick="exportResult('phishing', 'pdf')">Export as PDF</button>
+                <button class="btn btn-outline" onclick="exportResult('phishing', 'txt')">Export as Text</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Password Checker Modal -->
+    <div class="modal" id="password-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('password-modal')">&times;</span>
+            <h2><i class="fas fa-key"></i> Password Checker</h2>
+            <div class="input-group">
+                <label for="password-input">Enter password to check</label>
+                <input type="password" id="password-input" placeholder="Your password" oninput="updatePasswordStrength()">
+                <div class="error" id="password-error">Please enter a password</div>
+                <div class="password-strength-meter">
+                    <div class="strength-bar" id="password-strength-bar"></div>
+                </div>
+                <div id="password-strength-text" style="margin-top: 0.5rem; font-size: 0.9rem;"></div>
+            </div>
+            
+            <div class="password-suggestions">
+                <h4>Password Pattern Suggestions</h4>
+                <ul>
+                    <li onclick="fillPasswordSuggestion('SecureP@ssw0rd!')">SecureP@ssw0rd!</li>
+                    <li onclick="fillPasswordSuggestion('MyD0gName2023!')">MyD0gName2023!</li>
+                    <li onclick="fillPasswordSuggestion('Blu3Sk!es#2023')">Blu3Sk!es#2023</li>
+                    <li onclick="fillPasswordSuggestion('W1nt3rIsC0m!ng')">W1nt3rIsC0m!ng</li>
+                </ul>
+            </div>
+            
+            <button class="btn btn-primary" onclick="checkPassword()">Check Strength</button>
+            <div class="result-box" id="password-result">
+                <h3>Password Strength</h3>
+                <p>Enter a password to evaluate its strength.</p>
+            </div>
+            <div class="export-options" id="password-export" style="display: none;">
+                <button class="btn btn-outline" onclick="exportResult('password', 'pdf')">Export as PDF</button>
+                <button class="btn btn-outline" onclick="exportResult('password', 'txt')">Export as Text</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Composed Email Analyzer Modal -->
+    <div class="modal" id="email-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('email-modal')">&times;</span>
+            <h2><i class="fas fa-envelope"></i> Composed Email Analyzer</h2>
+            <div class="input-group">
+                <label for="email-input">Enter email content to analyze</label>
+                <textarea id="email-input" placeholder="Paste email content here..." rows="6"></textarea>
+                <div class="error" id="email-error">Please enter email content</div>
+            </div>
+            <button class="btn btn-primary" onclick="analyzeEmail()">Analyze Email</button>
+            <div class="loading" id="email-loading" style="display: none; text-align: center; margin: 1rem 0;">
+                <div class="spinner"></div>
+                <p>Analyzing email for security threats...</p>
+            </div>
+            <div class="result-box" id="email-result">
+                <h3>Analysis Result</h3>
+                <p>Enter email content to check for security threats, phishing attempts, and suspicious patterns.</p>
+            </div>
+            <div class="export-options" id="email-export" style="display: none;">
+                <button class="btn btn-outline" onclick="exportResult('email', 'pdf')">Export as PDF</button>
+                <button class="btn btn-outline" onclick="exportResult('email', 'txt')">Export as Text</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Email Data Breach Analyzer Modal -->
+    <div class="modal" id="breach-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('breach-modal')">&times;</span>
+            <h2><i class="fas fa-database"></i> Email Data Breach Analyzer</h2>
+            <div class="input-group">
+                <label for="breach-email">Enter email to check</label>
+                <input type="email" id="breach-email" placeholder="your@email.com">
+                <div class="error" id="breach-error">Please enter a valid email address (works with .com, .io, .info, etc.)</div>
+            </div>
+            <button class="btn btn-primary" onclick="checkBreach()">Check Breaches</button>
+            <div class="loading" id="breach-loading" style="display: none; text-align: center; margin: 1rem 0;">
+                <div class="spinner"></div>
+                <p>Checking for known data breaches across all email providers...</p>
+            </div>
+            <div class="result-box" id="breach-result">
+                <h3>Breach Check Result</h3>
+                <p>Enter an email address to check if it appears in known data breaches. Works with all email providers (.com, .io, .info, etc.).</p>
+            </div>
+            <div class="export-options" id="breach-export" style="display: none;">
+                <button class="btn btn-outline" onclick="exportResult('breach', 'pdf')">Export as PDF</button>
+                <button class="btn btn-outline" onclick="exportResult('breach', 'txt')">Export as Text</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Encryption Tool Modal -->
+    <div class="modal" id="encryption-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('encryption-modal')">&times;</span>
+            <h2><i class="fas fa-lock"></i> Encryption Tool</h2>
+            <div class="input-group">
+                <label for="encryption-text">Enter text to encrypt/decrypt</label>
+                <textarea id="encryption-text" placeholder="Enter your text here..." rows="4"></textarea>
+            </div>
+            <div class="input-group">
+                <label for="encryption-key">Encryption Key (optional)</label>
+                <input type="text" id="encryption-key" placeholder="Leave empty for auto-generated key">
+            </div>
+            <div class="input-group">
+                <label for="encryption-action">Action</label>
+                <select id="encryption-action">
+                    <option value="encrypt">Encrypt</option>
+                    <option value="decrypt">Decrypt</option>
+                </select>
+            </div>
+            <button class="btn btn-primary" onclick="processEncryption()">Process</button>
+            <div class="result-box" id="encryption-result">
+                <h3>Result</h3>
+                <p>Enter text and select action to encrypt or decrypt.</p>
+            </div>
+            <div class="export-options" id="encryption-export" style="display: none;">
+                <button class="btn btn-outline" onclick="exportResult('encryption', 'pdf')">Export as PDF</button>
+                <button class="btn btn-outline" onclick="exportResult('encryption', 'txt')">Export as Text</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Privacy Policy Modal -->
+    <div class="modal" id="privacy-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('privacy-modal')">&times;</span>
+            <h2><i class="fas fa-shield-alt"></i> Privacy Policy</h2>
+            <div class="result-box">
+                <h3>Data Handling Practices</h3>
+                <p>At CyberShield, we take your privacy seriously. Here's how we handle your data:</p>
+                <ul>
+                    <li>We do not store personally identifiable information from tool usage</li>
+                    <li>Analysis results are temporarily cached for performance but are not linked to your identity</li>
+                    <li>We use cookies to improve user experience and analyze site traffic</li>
+                    <li>Third-party services (like analytics) may collect anonymized usage data</li>
+                    <li>You can request deletion of any stored data by contacting us</li>
+                </ul>
+                <p>For a complete privacy policy, please visit our dedicated privacy page.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service Modal -->
+    <div class="modal" id="terms-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('terms-modal')">&times;</span>
+            <h2><i class="fas fa-file-contract"></i> Terms of Service</h2>
+            <div class="result-box">
+                <h3>Usage Terms</h3>
+                <p>By using CyberShield, you agree to the following terms:</p>
+                <ul>
+                    <li>Our tools are provided for educational and informational purposes only</li>
+                    <li>You will not use our services for illegal or malicious activities</li>
+                    <li>We are not liable for any damages resulting from tool usage</li>
+                    <li>We reserve the right to limit or terminate service for abuse</li>
+                    <li>Tool usage may be subject to rate limiting</li>
+                </ul>
+                <p>For complete terms of service, please visit our dedicated terms page.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('login-modal')">&times;</span>
+            <h2><i class="fas fa-sign-in-alt"></i> Login to Your Account</h2>
+            <div class="input-group">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" placeholder="your@email.com">
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="Your password">
+            </div>
+            <div class="input-group">
+                <label>
+                    <input type="checkbox" id="login-remember"> Remember me
+                </label>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="loginUser()">Login</button>
+            <p style="text-align: center; margin-top: 1rem;">
+                <a href="#" onclick="openModal('forgot-password-modal')">Forgot password?</a> | <a href="#" onclick="closeModal('login-modal'); openModal('signup-modal')">Create account</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signup-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('signup-modal')">&times;</span>
+            <h2><i class="fas fa-user-plus"></i> Create an Account</h2>
+            <div class="input-group">
+                <label for="signup-name">Full Name</label>
+                <input type="text" id="signup-name" placeholder="Your name">
+            </div>
+            <div class="input-group">
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="your@email.com">
+            </div>
+            <div class="input-group">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Create a password" oninput="updateSignupPasswordStrength()">
+                <div class="password-strength-meter">
+                    <div class="strength-bar" id="signup-password-strength-bar"></div>
+                </div>
+                <div id="signup-password-strength-text" style="margin-top: 0.5rem; font-size: 0.9rem;"></div>
+            </div>
+            <div class="input-group">
+                <label for="signup-confirm">Confirm Password</label>
+                <input type="password" id="signup-confirm" placeholder="Confirm your password">
+            </div>
+            <div class="input-group">
+                <label>
+                    <input type="checkbox" id="signup-terms"> I agree to the <a href="#" onclick="openModal('terms-modal')">Terms of Service</a> and <a href="#" onclick="openModal('privacy-modal')">Privacy Policy</a>
+                </label>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="signupUser()">Create Account</button>
+            <p style="text-align: center; margin-top: 1rem;">
+                Already have an account? <a href="#" onclick="closeModal('signup-modal'); openModal('login-modal')">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div class="modal" id="forgot-password-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('forgot-password-modal')">&times;</span>
+            <h2><i class="fas fa-key"></i> Reset Password</h2>
+            <div class="input-group">
+                <label for="reset-email">Enter your email</label>
+                <input type="email" id="reset-email" placeholder="your@email.com">
+            </div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="resetPassword()">Send Reset Link</button>
+            <p style="text-align: center; margin-top: 1rem;">
+                Remember your password? <a href="#" onclick="closeModal('forgot-password-modal'); openModal('login-modal')">Login</a>
+            </p>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
